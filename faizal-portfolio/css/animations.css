@@ -1,0 +1,273 @@
+
+/* =========================================
+   FAIZAL PORTFOLIO - ANIMATIONS
+========================================= */
+
+/* Smooth page scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Preloader animation */
+.preloader {
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.6s ease, visibility 0.6s ease;
+}
+
+.preloader.hide {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.preloader-spinner {
+    animation: spin 1s linear infinite;
+}
+
+/* Animated gradient text */
+.gradient-text {
+    background-size: 200% auto;
+    animation: gradientMove 4s ease infinite;
+}
+
+@keyframes gradientMove {
+    0%, 100% {
+        background-position: 0% center;
+    }
+    50% {
+        background-position: 100% center;
+    }
+}
+
+/* Hero entrance animations */
+.hero-content {
+    animation: fadeUp 1s ease both;
+}
+
+.hero-label {
+    animation: fadeUp 0.8s ease both;
+}
+
+.hero-title {
+    animation: fadeUp 1s ease 0.15s both;
+}
+
+.hero-description {
+    animation: fadeUp 1s ease 0.3s both;
+}
+
+.hero-buttons {
+    animation: fadeUp 1s ease 0.45s both;
+}
+
+.hero-socials {
+    animation: fadeUp 1s ease 0.6s both;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Floating profile image */
+.profile-frame {
+    animation: floatImage 5s ease-in-out infinite;
+}
+
+@keyframes floatImage {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+/* Profile image glow */
+.image-glow {
+    animation: glowPulse 3s ease-in-out infinite;
+}
+
+@keyframes glowPulse {
+    0%, 100% {
+        opacity: 0.5;
+        transform: scale(1);
+    }
+    50% {
+        opacity: 0.9;
+        transform: scale(1.08);
+    }
+}
+
+/* Floating information cards */
+.floating-card {
+    animation: floatingCard 4s ease-in-out infinite;
+}
+
+.floating-card:nth-child(2) {
+    animation-delay: 1s;
+}
+
+@keyframes floatingCard {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* Button glow effects */
+.btn-primary,
+.btn-outline {
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        background 0.3s ease;
+}
+
+.btn-primary:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 30px rgba(139, 92, 246, 0.35);
+}
+
+.btn-outline:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(139, 92, 246, 0.2);
+}
+
+/* Card hover animations */
+.skill-card,
+.project-card,
+.achievement-card,
+.timeline-item {
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
+}
+
+.skill-card:hover,
+.project-card:hover,
+.achievement-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+/* Image zoom inside project cards */
+.project-card img {
+    transition: transform 0.5s ease;
+}
+
+.project-card:hover img {
+    transform: scale(1.05);
+}
+
+/* Navigation hover animation */
+.nav-links a {
+    transition: color 0.3s ease;
+}
+
+.nav-links a::after {
+    transition: width 0.3s ease;
+}
+
+/* Social icon animation */
+.hero-socials a {
+    transition:
+        transform 0.3s ease,
+        color 0.3s ease,
+        background 0.3s ease;
+}
+
+.hero-socials a:hover {
+    transform: translateY(-5px) rotate(5deg);
+}
+
+/* Scroll reveal
+   JavaScript will add .reveal and .visible classes. */
+.reveal {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.js-enabled .reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease;
+}
+
+.js-enabled .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Reveal directions */
+.js-enabled .reveal-left {
+    opacity: 0;
+    transform: translateX(-35px);
+}
+
+.js-enabled .reveal-right {
+    opacity: 0;
+    transform: translateX(35px);
+}
+
+.js-enabled .reveal-left.visible,
+.js-enabled .reveal-right.visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Animated section underline */
+.section-heading::after {
+    transform-origin: left;
+    animation: underlineGrow 1s ease both;
+}
+
+@keyframes underlineGrow {
+    from {
+        transform: scaleX(0);
+    }
+    to {
+        transform: scaleX(1);
+    }
+}
+
+/* Back-to-top button */
+.back-to-top {
+    transition:
+        opacity 0.3s ease,
+        transform 0.3s ease,
+        background 0.3s ease;
+}
+
+.back-to-top:hover {
+    transform: translateY(-5px);
+}
+
+/* Loading shimmer */
+@keyframes shimmer {
+    0% {
+        background-position: -200% 0;
+    }
+    100% {
+        background-position: 200% 0;
+    }
+}
+
