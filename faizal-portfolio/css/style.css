@@ -1085,3 +1085,25 @@ img {
     background: linear-gradient(135deg, #a78bfa, #7c3aed);
 }
 
+
+/* FIX: Prevent hero buttons from changing size or position on click */
+
+.hero-buttons .btn {
+    transform: none;
+    transition: background-color 0.3s ease,
+                color 0.3s ease,
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
+    flex-shrink: 0;
+}
+
+.hero-buttons .btn:hover,
+.hero-buttons .btn:active,
+.hero-buttons .btn:focus {
+    transform: none;
+    outline-offset: 4px;
+}
+
+.hero-buttons .btn:active {
+    padding: 15px 24px;
+}
